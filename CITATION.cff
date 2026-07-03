@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below (preferred-citation)."
+title: "vce-noise-identification"
+type: software
+authors:
+  - family-names: Werner
+    given-names: Julia
+repository-code: "https://github.com/juliawerner/vce-noise-identification"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Reliable Mislabel Detection for Video Capsule Endoscopy Data"
+  authors:
+    - family-names: Werner
+      given-names: Julia
+    - family-names: Oexle
+      given-names: Julius
+    - family-names: Bause
+      given-names: Oliver
+    - family-names: Le Floch
+      given-names: Maxime
+    - family-names: Brinkmann
+      given-names: Franz
+    - family-names: Tolle
+      given-names: Hannah
+    - family-names: Hampe
+      given-names: Jochen
+    - family-names: Bringmann
+      given-names: Oliver
+  journal: "arXiv preprint arXiv:2602.06938"
+  year: 2026
+  url: "https://arxiv.org/abs/2602.06938"

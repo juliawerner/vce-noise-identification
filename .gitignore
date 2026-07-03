@@ -1,0 +1,11 @@
+galar.db
+galar_starter*.db
+trained_models/
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
+nohup.out
+nohup_*.out

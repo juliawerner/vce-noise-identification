@@ -1,0 +1,12 @@
+vce-noise-identification
+Copyright (c) 2026 the vce-noise-identification authors
+
+This product includes software adapted from HANNAH
+(University of Tübingen, Embedded Systems group — https://github.com/ekut-es/hannah),
+Copyright (c) 2022 University of Tübingen, licensed under the Apache License,
+Version 2.0.
+
+The following file is adapted from HANNAH source and remains subject to the
+Apache License, Version 2.0:
+
+  vce_labeling/collate.py — from hannah/datasets/collate.py (vision_collate_fn)
